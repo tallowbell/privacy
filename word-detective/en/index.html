@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Word Detective · TallowBell</title>
+<meta name="description" content="Privacy Policy of the mobile game Word Detective («Детектив слов»). Developer: TallowBell.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f1319">
+<style>
+  :root{
+    --bg:#0f1319; --paper:#151a21; --soft:#1a2029;
+    --ink:#e6ecf3; --body:#c2ccd8; --muted:#8592a2;
+    --line:#242c36; --accent:#7fa9f5; --accent-bg:rgba(127,169,245,.10);
+    --warn-bg:rgba(214,158,46,.10); --warn-line:#b8860b; --warn-ink:#e3c07a;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--body);
+    font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16px;line-height:1.7;
+  }
+  ::selection{background:rgba(127,169,245,.28);color:#fff}
+  ::-webkit-scrollbar{width:12px;height:12px}
+  ::-webkit-scrollbar-track{background:var(--bg)}
+  ::-webkit-scrollbar-thumb{background:#2b3440;border:3px solid var(--bg);border-radius:8px}
+  ::-webkit-scrollbar-thumb:hover{background:#3a4552}
+
+  .sheet{max-width:1080px;margin:0 auto;padding:40px 20px 72px}
+  .doc{background:var(--paper);border:1px solid var(--line);border-top:2px solid #3b5b8c;border-radius:5px}
+
+  .doc-head{padding:40px 48px 28px;border-bottom:1px solid var(--line)}
+  .brand{display:flex;align-items:center;gap:12px;margin-bottom:26px}
+  .mark{width:34px;height:34px;border:1.5px solid #4a5766;border-radius:3px;
+        display:grid;place-items:center;font-weight:700;font-size:14px;color:var(--ink);letter-spacing:.5px}
+  .brand-name{font-weight:600;color:var(--muted);letter-spacing:.16em;text-transform:uppercase;font-size:12px}
+  .brand-row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .lang{font-size:13.5px;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
+  .lang:hover{color:var(--accent);border-bottom-color:var(--accent)}
+  .kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+  h1{margin:0;font-size:30px;line-height:1.25;color:var(--ink);font-weight:650;letter-spacing:-.3px}
+  .lead{margin:14px 0 0;font-size:17px;color:var(--body);max-width:70ch}
+
+  table.req{width:100%;border-collapse:collapse;margin-top:28px;font-size:15px}
+  table.req th,table.req td{text-align:left;padding:11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  table.req th{width:230px;color:var(--muted);font-weight:500}
+  table.req td{color:var(--ink)}
+  table.req tr:last-child th,table.req tr:last-child td{border-bottom:0}
+  code{font-family:ui-monospace,Consolas,"SF Mono",monospace;font-size:13.5px;
+       background:#1c232c;border:1px solid #2a323d;padding:1px 6px;border-radius:3px;color:#a8c7e8}
+
+  .layout{display:grid;grid-template-columns:236px 1fr}
+  aside{position:sticky;top:0;align-self:start;padding:32px 26px;max-height:100vh;overflow:auto}
+  aside .t{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+  aside ol{list-style:none;margin:0;padding:0;counter-reset:t}
+  aside li{counter-increment:t;margin:0 0 2px}
+  aside a{display:block;padding:7px 10px;border-radius:3px;color:var(--body);text-decoration:none;
+          font-size:14.5px;border-left:2px solid transparent}
+  aside a:before{content:counter(t) ". ";color:var(--muted)}
+  aside a:hover{background:var(--accent-bg);color:var(--accent);border-left-color:var(--accent)}
+  main{padding:32px 48px 44px;min-width:0;border-left:1px solid var(--line)}
+
+  section{padding:22px 0;border-bottom:1px solid var(--line)}
+  section:last-of-type{border-bottom:0}
+  h2{margin:0 0 12px;font-size:19px;color:var(--ink);font-weight:640;letter-spacing:-.1px}
+  h2 span{color:var(--muted);font-weight:500;margin-right:10px}
+  p{margin:10px 0}
+  ul{margin:10px 0;padding-left:22px}
+  li{margin:6px 0}
+  strong{color:var(--ink)}
+  a{color:var(--accent)}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+  .callout{margin:16px 0 4px;padding:14px 18px;background:var(--accent-bg);
+           border-left:3px solid var(--accent);border-radius:0 3px 3px 0;font-size:15px;color:#cfe0f7}
+  .warn{background:var(--warn-bg);border-left-color:var(--warn-line);color:var(--warn-ink)}
+  footer{padding:22px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;
+         display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+  @media (max-width:900px){
+    .layout{grid-template-columns:1fr}
+    aside{position:static;max-height:none;border-bottom:1px solid var(--line);padding:24px}
+    aside ol{columns:2;column-gap:20px}
+    main{border-left:0;padding:24px 24px 32px}
+    .doc-head{padding:28px 24px 22px}
+    footer{padding:18px 24px}
+    h1{font-size:24px}
+    table.req th{width:150px}
+  }
+  @media (max-width:560px){aside ol{columns:1}}
+  @media print{
+    body{background:#fff;color:#000}
+    .sheet{padding:0;max-width:none}
+    .doc{border:0;background:#fff}
+    aside{display:none}.layout{grid-template-columns:1fr}
+    main{border-left:0}
+    main,.doc-head,footer{padding-left:0;padding-right:0}
+    h1,h2,strong,table.req td{color:#000}
+    .callout{background:#f4f6fa;color:#000}
+    a{color:#000;text-decoration:none}
+    code{background:#f2f2f2;color:#000}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+<article class="doc">
+
+  <header class="doc-head">
+    <div class="brand-row">
+      <div class="brand">
+        <div class="mark">TB</div>
+        <div class="brand-name">TallowBell · Independent Game Developer</div>
+      </div>
+      <a class="lang" href="../">Русская версия</a>
+    </div>
+    <p class="kicker">Legal information</p>
+    <h1>Privacy Policy</h1>
+    <p class="lead">Mobile game Word Detective («Детектив слов») for the Android platform.
+      This document describes the data processed by the game and how it is stored.</p>
+
+    <table class="req">
+      <tr><th>Application</th><td>Word Detective («Детектив слов»)</td></tr>
+      <tr><th>Package identifier</th><td><code>ru.tallowbell.worddetective</code></td></tr>
+      <tr><th>Developer</th><td>TallowBell</td></tr>
+      <tr><th>Contact</th><td><a href="mailto:tallowbell.team@gmail.com">tallowbell.team@gmail.com</a></td></tr>
+      <tr><th>Effective date</th><td>January 1, 2027</td></tr>
+      <tr><th>Revision</th><td>1.0 (current)</td></tr>
+    </table>
+
+    <div class="callout"><strong>Key points.</strong> The game does not collect or share personal data.
+      Game progress is stored only on the user's device. The Russian-language version of this Policy prevails.</div>
+  </header>
+
+  <div class="layout">
+    <aside>
+      <div class="t">Contents</div>
+      <ol>
+        <li><a href="#s1">General</a></li>
+        <li><a href="#s2">Data we use</a></li>
+        <li><a href="#s3">Permissions, analytics and ads</a></li>
+        <li><a href="#s4">Third parties</a></li>
+        <li><a href="#s5">Retention and deletion</a></li>
+        <li><a href="#s6">Children</a></li>
+        <li><a href="#s7">Policy changes</a></li>
+        <li><a href="#s8">Virtual items</a></li>
+        <li><a href="#s9">Contacts</a></li>
+      </ol>
+    </aside>
+
+    <main>
+      <section id="s1">
+        <h2><span>1.</span>General</h2>
+        <p>This Privacy Policy applies to the mobile game Word Detective («Детектив слов»), package identifier
+          <code>ru.tallowbell.worddetective</code> (the “Game”), distributed by the developer TallowBell.</p>
+        <p>The Game is an offline word puzzle for entertainment purposes. The Game's manifest does not declare the
+          <code>INTERNET</code> permission; no network communication with the developer's or third parties' servers takes place.
+          By starting to play, the user confirms that they have read this Policy.</p>
+      </section>
+
+      <section id="s2">
+        <h2><span>2.</span>Data we use</h2>
+        <p>The Game does not collect or share personal data. The only data the Game works with is game progress and settings:</p>
+        <ul>
+          <li>solved cases and found clues;</li>
+          <li>amount of in-game coins and hints;</li>
+          <li>daily reward, quests and the “Case of the day”;</li>
+          <li>achievements, rank and awarded rewards;</li>
+          <li>sound, music, vibration and interface language settings.</li>
+        </ul>
+        <p>This data is stored locally on the user's device in the application's local storage, is not sent to the
+          developer or third parties, and does not require registration, an account or authorization.</p>
+        <p>The developer does not collect names, phone numbers, email addresses, location, contacts, photos or files,
+          camera or microphone data, advertising identifiers or payment details.</p>
+      </section>
+
+      <section id="s3">
+        <h2><span>3.</span>Permissions, analytics and ad SDKs</h2>
+        <ul>
+          <li>The Game does not request dangerous permissions and does not declare the <code>INTERNET</code> permission.</li>
+          <li>The Game contains no analytics, tracking tools, ad SDKs or third-party libraries that transfer data.</li>
+          <li>The Game does not use cookies, does not create device identifiers and does not determine location.</li>
+        </ul>
+        <p>The only permission present in the manifest is the service permission
+          <code>DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>, added automatically by the AndroidX system library.
+          It is not a dangerous permission and does not grant access to the network, personal data or device features.</p>
+        <p>This revision describes version 1.0, distributed without ads. If advertising or analytics features are added,
+          this Policy will be updated before such a version is released.</p>
+      </section>
+
+      <section id="s4">
+        <h2><span>4.</span>Third parties</h2>
+        <p>No data is transferred to third parties. The Game has no technical ability to transfer data:
+          there is no network permission and no network code.</p>
+      </section>
+
+      <section id="s5">
+        <h2><span>5.</span>Retention and deletion</h2>
+        <p>Game progress is stored in the Game's local storage on the user's device. You can delete the data in one of the following ways:</p>
+        <ul>
+          <li>in the Game settings — the “Reset progress” button;</li>
+          <li>uninstall the Game from the device;</li>
+          <li>clear the application data in the Android system settings.</li>
+        </ul>
+        <p>After deletion or reset, game progress cannot be restored.</p>
+      </section>
+
+      <section id="s6">
+        <h2><span>6.</span>Children</h2>
+        <p>The Game does not collect personal data from users of any age and is not aimed at collecting data about children.
+          There is no registration, user communication, user-generated content or advertising.</p>
+      </section>
+
+      <section id="s7">
+        <h2><span>7.</span>Policy changes</h2>
+        <p>The current revision of the Policy is available at a permanent address:
+          <a href="https://tallowbell.github.io/privacy/word-detective/">https://tallowbell.github.io/privacy/word-detective/</a></p>
+        <p>The page address does not change when the text is updated. If future versions of the Game add features that
+          require data processing, the Policy will be updated before the release of such a version, with a new effective date
+          and revision number.</p>
+      </section>
+
+      <section id="s8">
+        <h2><span>8.</span>Virtual items and in-game currency</h2>
+        <p>In-game coins, hints and other in-game objects are virtual, have no monetary value and cannot be exchanged for money,
+          goods or services. Version 1.0 has no in-app purchases.</p>
+      </section>
+
+      <section id="s9">
+        <h2><span>9.</span>Contacts</h2>
+        <p>For questions about this Policy and data processing, contact the developer:</p>
+        <ul style="list-style:none;padding-left:0">
+          <li>Email: <a href="mailto:tallowbell.team@gmail.com">tallowbell.team@gmail.com</a></li>
+          <li>Website: <a href="https://tallowbell.github.io/privacy/word-detective/">https://tallowbell.github.io/privacy/word-detective/</a></li>
+          <li>VK / MAX: no separate accounts</li>
+        </ul>
+        <p style="color:var(--muted);font-size:14.5px;margin-top:16px">This document is for informational purposes
+          and is not legal advice.</p>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <span>© 2027 TallowBell. All rights reserved.</span>
+    <span>Revision 1.0 · 01.01.2027</span>
+  </footer>
+
+</article>
+</div>
+</body>
+</html>
